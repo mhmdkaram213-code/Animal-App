@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Discover Your Animal</title>
+</head>
+<body>
+    <section>
+      <div class="container-fluid p-0 vh-100 overflow-hidden">
+        <div class="row h-100">
+          <div class="left-section bg-light d-flex flex-column justify-content-center align-items-center text-center col-md-7">
+            <div class="px-4 px-md-0 ">
+              <h1 class="text-white">Discover Animals</h1>
+              <p class="text-light py-3">Explore the fascinating world of wildlife . Search for any animal to learn about it's <br> habitat diet, lifespan, and natural locations</p>
+              <form class="d-flex" action="">
+                <input id="searchInput" type="text" class="form-control border-1 border-opacity-50 border-black" placeholder="Enter animal name...">
+                <button id="searchBtn" type="button" class="btn btn-warning">Search</button>
+              </form>
+            </div>
+          </div>
+          <div class="right-section bg-black border border-2 border-white border-top-0 border-bottom-0 border-end-0 col-md-5 d-flex justify-content-center align-items-center">
+            <div id="result">
+              <!-- ^ empty value  -->
+              <!-- <div class="text-white text-center fa-2x">please enter an animal name.</div> -->
+              <!-- ^ invalid value  -->
+              <!-- <div class="text-white text-center fa-2x">no animal found</div> -->
+              <!-- ^ loading -->
+              <!-- <div class="d-flex justify-content-center align-items-center"><span class="loader"></span></div> -->
+              <!-- ^ animal card  -->
+              <!-- <div>
+                <div class="container bg-warning text-center py-4 px-5 rounded-3">
+                  <h3>Canadian Horse</h3>
+                  <p>Lorem, ipsum dolor.</p>
+                  <div class="container  text-start">
+                    <div class="row gy-2">
+                    <div class="col-12 py-1 bg-black rounded-3">
+                      <i></i>
+                      <h6 class="text-secondary pt-2">HABITAT</h6>
+                      <p class="text-white">Farms</p>
+                    </div>
+                    <div class="col-12 py-1 bg-black rounded-3">
+                      <i></i>
+                      <h6 class="text-secondary pt-2">DIET</h6>
+                      <p class="text-white">Herbivore</p>
+                    </div>
+                    <div class="col-12 py-1 bg-black rounded-3">
+                      <i></i>
+                      <h6 class="text-secondary pt-2">LIFESPAN</h6>
+                      <p class="text-white">20-25 years</p>
+                    </div>
+                    <div class="col-12 py-1 bg-black rounded-3">
+                      <i></i>
+                      <h6 class="text-secondary pt-2">TOP-SPEED</h6>
+                      <p class="text-white">unknown</p>
+                    </div>
+                   
+                  </div>
+                  </div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./JS/main.js"></script>
+</body>
+</html>
